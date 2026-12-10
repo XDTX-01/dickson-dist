@@ -1,13 +1,13 @@
 {
   "version": 1,
   "generator": "dist-manifest.js",
-  "createdAt": "2026-12-10T06:23:58.569Z",
+  "createdAt": "2026-12-10T09:26:49.371Z",
   "fileCount": 482,
   "totalBytes": 61862496,
   "files": {
     ".trigger": {
       "size": 7,
-      "sha256": "94fa43e04447d990576c6be046c92431bab330b778bf39670e33c04c62ad2e0b"
+      "sha256": "cf60e673ce0edcaca3188da9b6361ac27af0c2705f0fdc93529a0b95169fef97"
     },
     "WEB/300.gif": {
       "size": 9697,
