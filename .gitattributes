@@ -1,0 +1,4 @@
+# 禁止 Git 对签名产物做换行转换（Windows checkout 会把 LF 改成 CRLF，直接废掉 Ed25519 签名）
+dist-manifest.json -text
+dist-manifest.json.sig -text
+*.yml -text
