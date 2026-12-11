@@ -1,13 +1,13 @@
 {
   "version": 1,
   "generator": "dist-manifest.js",
-  "createdAt": "2026-12-10T09:26:49.371Z",
+  "createdAt": "2026-12-11T00:36:20.407Z",
   "fileCount": 482,
-  "totalBytes": 61862496,
+  "totalBytes": 61866106,
   "files": {
     ".trigger": {
       "size": 7,
-      "sha256": "cf60e673ce0edcaca3188da9b6361ac27af0c2705f0fdc93529a0b95169fef97"
+      "sha256": "b8af634a66d091d1c124675fbe2208a3c4d69db36832f7dcc4a99c6c30404cf0"
     },
     "WEB/300.gif": {
       "size": 9697,
@@ -18,8 +18,8 @@
       "sha256": "a2ffe5a4069c847ef3e052b7e579b0fb9cb99d941a63f74834cd9249065060ae"
     },
     "WEB/boot-guard.js": {
-      "size": 1083,
-      "sha256": "ee2fbfc42b1367445988e4e1a81f71944fe8990c0c3b67e30a471ce1b12112d8"
+      "size": 4198,
+      "sha256": "dfd0a55807ca35d09360c8722485bbd8b82db7635fbec9d3d03c6c80b890f4aa"
     },
     "WEB/dickson.icon": {
       "size": 567,
@@ -1930,8 +1930,8 @@
       "sha256": "5d556415e533c3809b54ade09cab7c45daf4d53372c547cb4dc632145e049f92"
     },
     "license/license.js": {
-      "size": 47039,
-      "sha256": "2a0026c42180d0d40823c9ee8207d0bbb0042b2379353b51c1f4e0958e2fede9"
+      "size": 47534,
+      "sha256": "0fcc52d4e48dead40bc4621f7e3ff59ff562c4965571324d50974acc430392a7"
     }
   }
 }
