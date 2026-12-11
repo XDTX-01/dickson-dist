@@ -1,13 +1,13 @@
 {
   "version": 1,
   "generator": "dist-manifest.js",
-  "createdAt": "2026-12-11T06:53:01.382Z",
+  "createdAt": "2026-12-11T07:11:41.652Z",
   "fileCount": 482,
-  "totalBytes": 61870407,
+  "totalBytes": 61870183,
   "files": {
     ".trigger": {
       "size": 7,
-      "sha256": "c982f9de633e527ed41044f1fe7e24f7a00df4923b223f100054dd0106cc95d6"
+      "sha256": "61aa87e6a4aaeb34d36d339452a3f22e721ab85bbf55adc98edcf8311809e0b8"
     },
     "WEB/300.gif": {
       "size": 9697,
@@ -57,9 +57,9 @@
       "size": 452,
       "sha256": "fbfcff9f81e44b2d9209aa50c8e29f70db8703c970004a075c4159c2ade5725e"
     },
-    "css/app.83ca5815.css": {
-      "size": 1392,
-      "sha256": "942b2b0f75f1b10fc754543d5a5067108a24d2569eafa9382bd733feb4c9483c"
+    "css/app.c62fd610.css": {
+      "size": 1168,
+      "sha256": "4beb9c9ace1241e5292b3e775ffd4a728bad6d019ae647c2eac30d99a86a18d4"
     },
     "css/chunk-vendors.34c3b325.css": {
       "size": 84532,
@@ -1879,7 +1879,7 @@
     },
     "index.html": {
       "size": 3196,
-      "sha256": "b23795ed63bb9d3c47caeb4656558f38a345078fcc03b426ac96adfc7ac15ad9"
+      "sha256": "45b94fd4a931a2ff4ce556242d584ab1f68977af083db71b186fb4e4f0b2bd7b"
     },
     "js/226.8268dfaa.js": {
       "size": 100221,
