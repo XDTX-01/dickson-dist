@@ -1,13 +1,13 @@
 {
   "version": 1,
   "generator": "dist-manifest.js",
-  "createdAt": "2026-12-12T08:18:19.075Z",
+  "createdAt": "2026-12-12T09:27:02.377Z",
   "fileCount": 482,
-  "totalBytes": 61862653,
+  "totalBytes": 61863027,
   "files": {
     ".trigger": {
       "size": 8,
-      "sha256": "ef392da50b0f67f043f927862c620da75618063d1dbfb8534344c72a9408e2a1"
+      "sha256": "8c758e8fcc42e8c47d54ed599142b9f0e5fe3eaff6b5750b891e88b478c5d3d5"
     },
     "WEB/300.gif": {
       "size": 9697,
@@ -1930,8 +1930,8 @@
       "sha256": "5d556415e533c3809b54ade09cab7c45daf4d53372c547cb4dc632145e049f92"
     },
     "license/license.js": {
-      "size": 48375,
-      "sha256": "fbb6d2e0d8d94238c11ffac6dc335b0f1e6c4440ea8da7eb9a7682ea8a05b57e"
+      "size": 48749,
+      "sha256": "46a6d803de6005ce6887703464ba165b8b28faf675a145f2f6d7944a26a87d44"
     }
   }
 }
