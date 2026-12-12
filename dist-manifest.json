@@ -1,13 +1,13 @@
 {
   "version": 1,
   "generator": "dist-manifest.js",
-  "createdAt": "2026-12-12T09:27:02.377Z",
-  "fileCount": 482,
-  "totalBytes": 61863027,
+  "createdAt": "2026-12-12T09:56:29.896Z",
+  "fileCount": 484,
+  "totalBytes": 62156630,
   "files": {
     ".trigger": {
       "size": 8,
-      "sha256": "8c758e8fcc42e8c47d54ed599142b9f0e5fe3eaff6b5750b891e88b478c5d3d5"
+      "sha256": "65c2d52c3d536348edea378bedd43ada8278d467d25316edf61372b15289d5ff"
     },
     "WEB/300.gif": {
       "size": 9697,
@@ -18,8 +18,8 @@
       "sha256": "a2ffe5a4069c847ef3e052b7e579b0fb9cb99d941a63f74834cd9249065060ae"
     },
     "WEB/boot-guard.js": {
-      "size": 10134,
-      "sha256": "0d220d168db489b83b5a0ed39943d8c04ef72b166f854b0ab41002b682b619ae"
+      "size": 10304,
+      "sha256": "ecee74324645ea8373310f9e9230350ef577298c7e092a0d0ad24c953ea51594"
     },
     "WEB/dickson.icon": {
       "size": 567,
@@ -785,6 +785,10 @@
       "size": 324465,
       "sha256": "d24fff22411ccff21ca66a0d54e695fa40c3cd907f270961381b8e5af1bce5af"
     },
+    "img/皮/意大利皮/意大利K669墨绿色.jpg": {
+      "size": 265430,
+      "sha256": "b75d2f0b004d1297d76b15a6bbe723a2e70735c11edc6094f4db8e91da248157"
+    },
     "img/皮/意大利皮/意大利S641浅啡色.jpg": {
       "size": 81214,
       "sha256": "7e08c12a086b6dd6076c79f0567b25fed4d31d86c91377755e69d6d89b5cb373"
@@ -974,8 +978,8 @@
       "sha256": "fe2ca5f9ec52a8afb9d7b36ff0bc65675f5e31f7338e2d2467167bddc8d80b61"
     },
     "img-manifest.json": {
-      "size": 37465,
-      "sha256": "0c859492e8e9ca9eb1f065948276689f9557ca14aa0214f846d078f91b57e03f"
+      "size": 37666,
+      "sha256": "382275ab0ffca3606870f2c25508b4f3db40066a154c97ada5cd76f342cc986f"
     },
     "img-thumb/img-thumb.txt": {
       "size": 0,
@@ -1689,6 +1693,10 @@
       "size": 28958,
       "sha256": "38358e6bae6dd86f87efe12962313ca94b79ea984aa8b895d74da22ff165c737"
     },
+    "img-thumb/皮/意大利皮/意大利K669墨绿色.jpg": {
+      "size": 25812,
+      "sha256": "274eb25a6147cf35f4bead2911f56485945a8ce84b63955fefb6890c94ba8025"
+    },
     "img-thumb/皮/意大利皮/意大利S641浅啡色.jpg": {
       "size": 18587,
       "sha256": "9a29c4a312fefa57e9223291091d125e5cf090cef115752b732bb1505730223b"
@@ -1879,7 +1887,7 @@
     },
     "index.html": {
       "size": 3196,
-      "sha256": "b5a4572d8c1d6fb1aa8c3584d02c7d2c8d799c25252330ef68e180343c9a317d"
+      "sha256": "58b99fc9b0ed1dd8febabc3a0e67344e74b6b5ecfee214b4291adea19552727e"
     },
     "js/226.8268dfaa.js": {
       "size": 100221,
@@ -1909,29 +1917,29 @@
       "size": 875278,
       "sha256": "673fce4d2c7a3f15a3a012e6929196b6c3441d4b5aa39492f0d000ca90962944"
     },
-    "js/app.fa8cdd89.js": {
-      "size": 449895,
-      "sha256": "703a60ecbc12b35aab3eb05bb36b9573e488e2c68465c3a3cfa39444cc5a799a"
+    "js/app.1850a476.js": {
+      "size": 451408,
+      "sha256": "1c2207f1277c4c1b1da58465c5583b24a750e7f2b2c49a6e5b9ebf5f081b5d39"
     },
     "js/chunk-vendors.bc3da943.js": {
       "size": 402531,
       "sha256": "a87ea4c6aa76460b4eab6d895cec0fd6a1b7e765fc053597f44c931b09bc31b8"
     },
-    "js/materials-seed.4158aa22.js": {
-      "size": 426814,
-      "sha256": "1a9fda0fb6499f495211644ce37698cbffbc21073e461b53f801802f16f7dc70"
+    "js/materials-seed.7401e2f0.js": {
+      "size": 425576,
+      "sha256": "eff765b22f330155131071978363fc764c98f37bafbc3f3d74d971be32fa2caf"
     },
     "license/config.js": {
-      "size": 734,
-      "sha256": "3a58f5477f96cc818f58f9f6ff218533fb8a3b4bb0ec71c8d3acbaa9b7aeb3a3"
+      "size": 719,
+      "sha256": "43a66e840077f5a91f018857d520cdb59abb38ce1c312a66184caa40f3a5e208"
     },
     "license/guard.js": {
       "size": 387,
       "sha256": "5d556415e533c3809b54ade09cab7c45daf4d53372c547cb4dc632145e049f92"
     },
     "license/license.js": {
-      "size": 48749,
-      "sha256": "46a6d803de6005ce6887703464ba165b8b28faf675a145f2f6d7944a26a87d44"
+      "size": 50479,
+      "sha256": "5066e5e5dd7f85632a5a661a3881b20f68358f085ec1326698bce0c9c157c495"
     }
   }
 }
