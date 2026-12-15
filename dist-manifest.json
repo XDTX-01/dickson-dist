@@ -1,13 +1,13 @@
 {
   "version": 1,
   "generator": "dist-manifest.js",
-  "createdAt": "2026-12-14T06:12:26.480Z",
+  "createdAt": "2026-12-15T07:36:31.527Z",
   "fileCount": 484,
-  "totalBytes": 62156919,
+  "totalBytes": 62146713,
   "files": {
     ".trigger": {
       "size": 8,
-      "sha256": "b74fb76b23a4ef35e59caabc14e67b8d1bceec74cfec258cc32fcc609edcb1ab"
+      "sha256": "293519be293caa0887518ef11fdc219b6dd10f52be8f492a4ea8575dbfc12027"
     },
     "WEB/300.gif": {
       "size": 9697,
@@ -1887,7 +1887,7 @@
     },
     "index.html": {
       "size": 3196,
-      "sha256": "58b99fc9b0ed1dd8febabc3a0e67344e74b6b5ecfee214b4291adea19552727e"
+      "sha256": "3d378b28f3b005d8a974145eb09733dff626ce76aff5017ffab24aa85944e3a3"
     },
     "js/226.8268dfaa.js": {
       "size": 100221,
@@ -1917,9 +1917,9 @@
       "size": 875278,
       "sha256": "673fce4d2c7a3f15a3a012e6929196b6c3441d4b5aa39492f0d000ca90962944"
     },
-    "js/app.1850a476.js": {
-      "size": 451408,
-      "sha256": "1c2207f1277c4c1b1da58465c5583b24a750e7f2b2c49a6e5b9ebf5f081b5d39"
+    "js/app.c6aac5bd.js": {
+      "size": 441202,
+      "sha256": "8d59447093e05c25c4f0808c09389070f128b488b00c589c3dc0c61ed3aa8abb"
     },
     "js/chunk-vendors.bc3da943.js": {
       "size": 402531,
