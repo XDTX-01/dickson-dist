@@ -1,9 +1,9 @@
 {
   "version": 1,
   "generator": "dist-manifest.js",
-  "createdAt": "2026-12-24T08:45:38.181Z",
+  "createdAt": "2026-12-25T08:54:27.438Z",
   "fileCount": 484,
-  "totalBytes": 62157844,
+  "totalBytes": 62156756,
   "files": {
     ".trigger": {
       "size": 7,
@@ -77,10 +77,6 @@
       "size": 9697,
       "sha256": "7ae4ae04f7a281aec380af7124b1a4aa9430cb4a4bb53e2615b00f4e0456911d"
     },
-    "img/其它/19巴比伦灰.jpg": {
-      "size": 1798434,
-      "sha256": "32345f29999e93a5657f3e0196bb00a9f5e4734deb51d5d468b97d92da311b65"
-    },
     "img/其它/DX001木地板.jpg": {
       "size": 65936,
       "sha256": "9c734150f4b8df664be962f8b45c61a1f7b413b313f07b63bacccc45187b11db"
@@ -104,6 +100,10 @@
     "img/其它/峡谷啡.jpg": {
       "size": 104795,
       "sha256": "48d5488c3aa09da4ff5d98310e1651f4536be9b26171a0af29e415b238452785"
+    },
+    "img/其它/巴比伦灰.jpg": {
+      "size": 1798434,
+      "sha256": "32345f29999e93a5657f3e0196bb00a9f5e4734deb51d5d468b97d92da311b65"
     },
     "img/其它/幻影乳胶漆.jpg": {
       "size": 10323,
@@ -293,22 +293,6 @@
       "size": 1132,
       "sha256": "c9742eba13c721f6365df0898ff0c341afdf7ed561f5b6b96d9dc225ed0a1b0a"
     },
-    "img/布/28D793-16.JPG": {
-      "size": 135714,
-      "sha256": "dbd13b6766fee5452e9a58e1ad6f8e41d919b3d3c95a4ebde07beb1baf1a72c0"
-    },
-    "img/布/29D793-412.JPG": {
-      "size": 130641,
-      "sha256": "27122ffe5ab5639e0d3949b4af9b5ed9c3a2eae6d3cdad53340e8b72bddb1696"
-    },
-    "img/布/30D793-1628.JPG": {
-      "size": 129976,
-      "sha256": "bb9a3f19aac847b16b2e0f1043e5fc7b49e0007e124c58053ac3b10a63dcc8d1"
-    },
-    "img/布/31-R806-0730-tuya.jpg": {
-      "size": 422068,
-      "sha256": "9ff1d40cce47010332931662ca895241adbedadeb98757b8400335eb16da83b9"
-    },
     "img/布/806-39.jpg": {
       "size": 1608002,
       "sha256": "d687e29cff3bb791c875657ae02d3209889a02299d9ac68a2c09352057f9e1a3"
@@ -361,6 +345,18 @@
       "size": 106268,
       "sha256": "881325f49f4e66e6e5da6d880120d125727fba20c702afe19ad882a4a925a985"
     },
+    "img/布/D793-16.JPG": {
+      "size": 135714,
+      "sha256": "dbd13b6766fee5452e9a58e1ad6f8e41d919b3d3c95a4ebde07beb1baf1a72c0"
+    },
+    "img/布/D793-1628.JPG": {
+      "size": 129976,
+      "sha256": "bb9a3f19aac847b16b2e0f1043e5fc7b49e0007e124c58053ac3b10a63dcc8d1"
+    },
+    "img/布/D793-412.JPG": {
+      "size": 130641,
+      "sha256": "27122ffe5ab5639e0d3949b4af9b5ed9c3a2eae6d3cdad53340e8b72bddb1696"
+    },
     "img/布/D793-B2芥末黄布.jpg": {
       "size": 122646,
       "sha256": "127bb99809a96f1c9dde5443d808fcf2bef4570f4f35a4545f4c238a729c6001"
@@ -385,6 +381,10 @@
       "size": 420976,
       "sha256": "ffaa40f0bff7580096a9766bf4191b6779e34bea2b14298093eb392a4dd34f2b"
     },
+    "img/布/H808-06A(N)墨绿色.jpg": {
+      "size": 1267111,
+      "sha256": "ae67d2001fba3c20ad45326a024cf9fa7c2fe4dd9465aac7408bb4e65713f26a"
+    },
     "img/布/H808-09A(N)橙黄色.jpg": {
       "size": 1587213,
       "sha256": "c40725bc9cc2cb29f2f3b15fec22fdf172dd82ce33660fd7ca1edfb13fb2b096"
@@ -393,9 +393,9 @@
       "size": 1608002,
       "sha256": "d687e29cff3bb791c875657ae02d3209889a02299d9ac68a2c09352057f9e1a3"
     },
-    "img/布/H808-11A(N)墨绿色.jpg": {
-      "size": 1267111,
-      "sha256": "ae67d2001fba3c20ad45326a024cf9fa7c2fe4dd9465aac7408bb4e65713f26a"
+    "img/布/H808-11A(N)酒红色.jpg": {
+      "size": 1551031,
+      "sha256": "5037d642310dd8b41ea134ed718967faee5d381b596631a976f03364e4426eda"
     },
     "img/布/H808-14A(N)灰色.jpg": {
       "size": 1033254,
@@ -408,10 +408,6 @@
     "img/布/H808-4A(N)啡色.jpg": {
       "size": 1311462,
       "sha256": "d07a91bc632906d8e6916737c22d8894fd95ad9aefe74435216a125030f326c4"
-    },
-    "img/布/H808-6A(N)酒红色.jpg": {
-      "size": 1551031,
-      "sha256": "5037d642310dd8b41ea134ed718967faee5d381b596631a976f03364e4426eda"
     },
     "img/布/HR797-02啡色.jpg": {
       "size": 125326,
@@ -428,6 +424,10 @@
     "img/布/R806-02-2灰色.jpg": {
       "size": 1033254,
       "sha256": "1d49bd9981f1096ab9e9239b96fd12cfae9a339c92431e4d9ecc9a6c2b709a6f"
+    },
+    "img/布/R806-0730.jpg": {
+      "size": 422068,
+      "sha256": "9ff1d40cce47010332931662ca895241adbedadeb98757b8400335eb16da83b9"
     },
     "img/布/R806-20-1橙黄.jpg": {
       "size": 1587213,
@@ -978,16 +978,12 @@
       "sha256": "fe2ca5f9ec52a8afb9d7b36ff0bc65675f5e31f7338e2d2467167bddc8d80b61"
     },
     "img-manifest.json": {
-      "size": 37666,
-      "sha256": "382275ab0ffca3606870f2c25508b4f3db40066a154c97ada5cd76f342cc986f"
+      "size": 37621,
+      "sha256": "f07dfbf05fc64563fdd1e861b2fe1115045fe2aa1974ddfc89358233965b9421"
     },
     "img-thumb/img-thumb.txt": {
       "size": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "img-thumb/其它/19巴比伦灰.jpg": {
-      "size": 21770,
-      "sha256": "ed0cc5c98f627ab7102cc1f0ea81328fef6334f75aecf52c27b59ec1f5d6f64b"
     },
     "img-thumb/其它/DX001木地板.jpg": {
       "size": 22601,
@@ -1012,6 +1008,10 @@
     "img-thumb/其它/峡谷啡.jpg": {
       "size": 32116,
       "sha256": "a93dcb70ee0fea76fbdd81bafd3750ddcdda402b575b0fec31009a18b7671532"
+    },
+    "img-thumb/其它/巴比伦灰.jpg": {
+      "size": 21770,
+      "sha256": "ed0cc5c98f627ab7102cc1f0ea81328fef6334f75aecf52c27b59ec1f5d6f64b"
     },
     "img-thumb/其它/幻影乳胶漆.jpg": {
       "size": 5257,
@@ -1201,22 +1201,6 @@
       "size": 774,
       "sha256": "73c25bcbd101e6fb98da8e688d0d9349c57b84b3a0fed75e47cacfe83480db3c"
     },
-    "img-thumb/布/28D793-16.jpg": {
-      "size": 31022,
-      "sha256": "fe1daee8661996087a82e2afade2f85e12b38c3bb67af334e27ab64e5909c5bc"
-    },
-    "img-thumb/布/29D793-412.jpg": {
-      "size": 29847,
-      "sha256": "f154044e355c166fbcaee1a9875a50ca936f214f8f41d3e3e66e3495591b29cc"
-    },
-    "img-thumb/布/30D793-1628.jpg": {
-      "size": 31748,
-      "sha256": "ec90d10c04ea1ec81bfdc06d987ecb541ecb29d95f3a4a14ab50af0317bd1c46"
-    },
-    "img-thumb/布/31-R806-0730-tuya.jpg": {
-      "size": 34544,
-      "sha256": "5334a2cc568ee1ba8ca51bee1cc124814aac4e31f780f4ae4bd224f20f63ecca"
-    },
     "img-thumb/布/806-39.jpg": {
       "size": 48014,
       "sha256": "50d9221d142e16a540ff9aa4bdef2ea8409796dabe0d58f0ede595c28ad3b840"
@@ -1269,6 +1253,18 @@
       "size": 28315,
       "sha256": "7ca2dcbc35daf7a9ee14e3d55f083296b920e84237cbb9c1a882f4ef683e654a"
     },
+    "img-thumb/布/D793-16.jpg": {
+      "size": 31022,
+      "sha256": "fe1daee8661996087a82e2afade2f85e12b38c3bb67af334e27ab64e5909c5bc"
+    },
+    "img-thumb/布/D793-1628.jpg": {
+      "size": 31748,
+      "sha256": "ec90d10c04ea1ec81bfdc06d987ecb541ecb29d95f3a4a14ab50af0317bd1c46"
+    },
+    "img-thumb/布/D793-412.jpg": {
+      "size": 29847,
+      "sha256": "f154044e355c166fbcaee1a9875a50ca936f214f8f41d3e3e66e3495591b29cc"
+    },
     "img-thumb/布/D793-B2芥末黄布.jpg": {
       "size": 34570,
       "sha256": "87e573f2d9233d10e97c5f523da4a0b617b53ff6fccf242bf0a01cc230bc3ea1"
@@ -1293,6 +1289,10 @@
       "size": 32347,
       "sha256": "8bab933d723f064f51154a9d0e82c435ba8af9a95a598bfda2624855d69c5c31"
     },
+    "img-thumb/布/H808-06A(N)墨绿色.jpg": {
+      "size": 33346,
+      "sha256": "1fb119da541143dc0b1567a0d8d60de70d835b51dc5613e62437b56e3fd6d094"
+    },
     "img-thumb/布/H808-09A(N)橙黄色.jpg": {
       "size": 47509,
       "sha256": "1b8ef0f3b51ad750f048cbb34e8863c5c2083acfa92db68c99d3c5b2bb2109fd"
@@ -1301,9 +1301,9 @@
       "size": 48014,
       "sha256": "50d9221d142e16a540ff9aa4bdef2ea8409796dabe0d58f0ede595c28ad3b840"
     },
-    "img-thumb/布/H808-11A(N)墨绿色.jpg": {
-      "size": 33346,
-      "sha256": "1fb119da541143dc0b1567a0d8d60de70d835b51dc5613e62437b56e3fd6d094"
+    "img-thumb/布/H808-11A(N)酒红色.jpg": {
+      "size": 42080,
+      "sha256": "e62280e5baa60281018adc1e19a02acd001e13380224b1396563d7bb85f3b603"
     },
     "img-thumb/布/H808-14A(N)灰色.jpg": {
       "size": 31406,
@@ -1316,10 +1316,6 @@
     "img-thumb/布/H808-4A(N)啡色.jpg": {
       "size": 35115,
       "sha256": "af93808bf8c1672137f72d8060208b274bd3f16822d19a15ade40e29420a604f"
-    },
-    "img-thumb/布/H808-6A(N)酒红色.jpg": {
-      "size": 42080,
-      "sha256": "e62280e5baa60281018adc1e19a02acd001e13380224b1396563d7bb85f3b603"
     },
     "img-thumb/布/HR797-02啡色.jpg": {
       "size": 33503,
@@ -1336,6 +1332,10 @@
     "img-thumb/布/R806-02-2灰色.jpg": {
       "size": 31406,
       "sha256": "891abe181a56c3c6909cfa4f8974371079eae87c654b587943f3d1009bb99838"
+    },
+    "img-thumb/布/R806-0730.jpg": {
+      "size": 34544,
+      "sha256": "5334a2cc568ee1ba8ca51bee1cc124814aac4e31f780f4ae4bd224f20f63ecca"
     },
     "img-thumb/布/R806-20-1橙黄.jpg": {
       "size": 47509,
@@ -1887,7 +1887,7 @@
     },
     "index.html": {
       "size": 3203,
-      "sha256": "331023f592746f97c52a60e8d3b60fc8144f6c81304c4d97c92f5e44d4f83a95"
+      "sha256": "3d2c711b3ea689b9816689aafaaa3e430817c07009e11ff72ad463494e521892"
     },
     "js/226.8268dfaa.js": {
       "size": 100221,
@@ -1897,9 +1897,9 @@
       "size": 73071,
       "sha256": "d0e6d4a784af779fcf21d6343188b03d3f449ecc12b528162a933c1bb8dbeddc"
     },
-    "js/39.134e9b83.js": {
-      "size": 418409,
-      "sha256": "c1eecb5d588779f9311fcb580c4ca636db63e3db97e6659a7f6e600a6134124a"
+    "js/39.c9dca4a7.js": {
+      "size": 428815,
+      "sha256": "356cc37818c1582128ef6554cb854611b363f2ebf9e8ec6dfba4c436114dc20d"
     },
     "js/460.02631a52.js": {
       "size": 885354,
@@ -1921,9 +1921,9 @@
       "size": 94707,
       "sha256": "788c31114f110b396c0c52f993f6d3b89d585d5abceb0394d6ec61bfe469ac39"
     },
-    "js/app.dfdafad4.js": {
-      "size": 451443,
-      "sha256": "52a7ea9d9dd5757e4dc41312cfaa4c15fe571f8416203b0d937c6b9f7fe0073a"
+    "js/app.d1797edb.js": {
+      "size": 438992,
+      "sha256": "5f76701e094a7b4f1373b373a03f6c8df3292b8c618a56d1ca41ba1b307befe5"
     },
     "js/chunk-vendors.bc3da943.js": {
       "size": 402531,
@@ -1938,8 +1938,8 @@
       "sha256": "5d556415e533c3809b54ade09cab7c45daf4d53372c547cb4dc632145e049f92"
     },
     "license/license.js": {
-      "size": 51245,
-      "sha256": "5b37de7a869aa81a29fce59996a84e3bacf61f2054c87cb4dbbef98e0395bef3"
+      "size": 52247,
+      "sha256": "0cc298a293ecfb750d0fea8ef87472f26ac037b272dd0d7ab8459d1cc3a4a96f"
     }
   }
 }
